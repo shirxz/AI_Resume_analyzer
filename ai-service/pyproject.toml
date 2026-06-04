@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "ai_resume_service"
+version = "0.1.0"
+description = "AI service for resume analysis and job matching"
+authors = ["AI Architect <ai@example.com>"]
+packages = [{include = "app"}]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.111.0"
+uvicorn = "^0.23.0"
+langchain-core = "^1.2.0"
+pydantic = "^2.7.0"
+"python-multipart" = "^0.0.7"
+requests = "^2.32.0"
+"pdfminer.six" = "20240706"
+openai = "^2.36.0"
+"google-genai" = "^2.3.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
